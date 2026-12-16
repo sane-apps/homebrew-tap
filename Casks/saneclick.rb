@@ -1,6 +1,6 @@
 cask "saneclick" do
-  version "1.3.6"
-  sha256 "7edaa8599d3428fb91e924c3b7b0f33f7603ae1a53c865fed7f4780ec135ef69"
+  version "1.3.7"
+  sha256 "03e372b8fd116ec6b3263abee296cffe03ddb013c0a5989b23fba8dce38ee979"
 
   url "https://dist.saneclick.com/updates/SaneClick-#{version}.zip"
   name "SaneClick"
