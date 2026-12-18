@@ -1,6 +1,6 @@
 cask "sanesales" do
-  version "1.3.12"
-  sha256 "59d8a412c82f1006adbc0b6e6a2ff3e8eadae0b264e6abb27490a0ee41acedf4"
+  version "1.3.13"
+  sha256 "cf5b2e65b9301736cf69c0c3c56388b0f77e1d51d9018163f384e218000cea7e"
 
   url "https://dist.sanesales.com/updates/SaneSales-#{version}.zip"
   name "SaneSales"
