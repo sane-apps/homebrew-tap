@@ -1,6 +1,6 @@
 cask "sanehosts" do
-  version "1.1.31"
-  sha256 "b440161fbfe4b6f5147e9c9dce46ad779672ba34b0cda8131f09bc95ef49e0fd"
+  version "1.1.32"
+  sha256 "ed31b3715c1374cc8c71b72349f1fb3dcb70f52206b0ad8aa3af1db523eb2874"
 
   url "https://dist.sanehosts.com/updates/SaneHosts-#{version}.zip"
   name "SaneHosts"
