@@ -1,6 +1,6 @@
 cask "saneclip" do
-  version "2.3.30"
-  sha256 "b96946c08df7ea6f79bb7d9d25ad4fa2c993960005901d5130baa609e930f50b"
+  version "2.3.31"
+  sha256 "8112c8e1325f5db7f806487175df0581358626cf684b4335677f5f9e04240454"
 
   url "https://dist.saneclip.com/updates/SaneClip-#{version}.zip"
   name "SaneClip"
